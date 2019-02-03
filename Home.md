@@ -2,7 +2,7 @@ Welcome to the duckhunt wiki!
 <h1>DuckHunter</h1>
 <h3>Prevent RubberDucky (or other keystroke injection) attacks</h3>
 <h3>Try Out the new Set Up GUI it helps you to setup the software and we have just released a new feature that allows you to run the script every time your computer starts automatically<h3>
-
+![](https://raw.githubusercontent.com/kai9987kai/kai9987kai.github.io/master/screenshot.PNG)
 
 **Read this program's postmortem at my [blog](http://konukoii.com/blog/2016/10/26/duckhunting-stopping-automated-keystroke-injection-attacks/)**
 
